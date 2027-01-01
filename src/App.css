@@ -1,0 +1,12 @@
+.page {
+    margin-top: 0rem;
+    margin-left: 20rem;
+    margin-right:20rem;
+}
+
+@media (max-width: 1300px) {
+    .page {
+        margin-left: 2rem;
+        margin-right: 2rem;
+    }
+}

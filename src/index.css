@@ -1,0 +1,25 @@
+:root {
+  max-width: 100%;
+
+
+  --background: #1a1a19;
+  --surface: #373637;
+  --surface-text: #f0efec;
+  --surface-alt-text: #d0cfcc;
+  --surface-accent: #2f4a3a;
+  --link: #8fd1a8;
+
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background: var(--background);
+  color: var(--surface-text);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body {
+  margin: 0;
+}

@@ -1,0 +1,182 @@
+[
+    {
+        "path" : "/",
+        "title": "Home",
+        "hero" : {
+            "above" : "Computer Science and Psychology · Rochester, New York",
+            "main" : "Will Hager",
+            "sub" : "Third year computer science and psychology student with interest in robust software engineering and human-computer interaction (HCI).",
+            "buttonRow" : [
+                {
+                    "link": "/William Hager, Resume.pdf",
+                    "text": "View Resume (PDF)",
+                    "icon": "download"
+                }
+            ]
+        },
+        "work" : {
+            "header" : "Work Experience",
+            "items" : [
+                {
+                    "header": "Artifical Intelligence Reseacher",
+                    "sub": "Roc-HCI Lab, University of Rochester",
+                    "across": "August 2025 - Present",
+                    "skills" : ["Python", "NLP", "HCI"],
+                    "ref" : null
+                },
+                {
+                    "header": "Software Engineer Intern",
+                    "sub": "M&T Bank",
+                    "across" : "June 2026 - August 2026",
+                    "skills" : ["Angular", "JavaScript", "ServiceNow"],
+                    "ref" : null
+                }
+            ]
+        },
+        "projects" : {
+            "header" : "Selected Projects",
+            "items" : [
+                {
+                    "header": "Runesworn",
+                    "sub": "Dice-based rogue-lite RPG",
+                    "across" : "Februrary 2025 - Present",
+                    "skills" : ["Godot", "GDScript", "Game Design"],
+                    "ref" : "https://github.com/willhager/runesworn"
+                },
+                {
+                    "header" : "University of Rochester CRANES Website",
+                    "sub" : "Full-stack website for CRANES club",
+                    "across" : "August 2026 - December 2026",
+                    "skills": ["React", "JavaScript", "MongoDB"],
+                    "ref" : "https://website-g9wg.netlify.app/"
+                },
+                {
+                    "header" : "University of Rochester Baja SAE Website",
+                    "sub" : "Full-stack website for Baja SAE club",
+                    "across" : "January 2026 - May 2026",
+                    "skills": ["React", "JavaScript", "MongoDB"],
+                    "ref" : "https://urbajasae.com"
+                },
+                {
+                    "header" : "CatGPT",
+                    "sub" : "Cat-based chatbot built on Xenova MiniLM",
+                    "across" : "May 2026",
+                    "skills": ["JavaScript", "NLP"],
+                    "ref" : "https://willhager.github.io/catgpt/"
+                }
+            ]
+        }
+    },
+    {
+        "path": "/research",
+        "title": "Research",
+        "hero" : {
+            "above" : "Research",
+            "main" : "HCI & AI Research",
+            "sub" : "I work at the intersection of HCI and AI with the Roc-HCI lab under Dr. Ehsan Hoque. Previous work dealt with machine-generated text detection, and I'm currently working on motivated reasoning detection in dialogues."
+        },
+        "papers" : {
+            "header": "Publications",
+            "items" : [
+                {
+                    "header" : "Inverse Turing Bench: Evaluating Language Models as Judges of Human vs. AI Dialogue",
+                    "skills" : ["William Hager", "Ishika Rathi", "Masum Hasan", "Cameron Robert Jones"],
+                    "sub" : "Proceedings of the 3rd Workshop on Language Understanding in the Human-Machine Era (LUHME 2026)",
+                    "across" : "27 October 2026",
+                    "ref" : "https://aclanthology.org/2026.luhme-1.25/#"
+                }
+            ]
+        },
+        "preprints" : {
+            "header": "Preprints",
+            "items" : [
+                {
+                    "header" : "Classifying Reasoning Motivations in Conversational Settings",
+                    "skills": ["Neeley Pate", "Adiba Mahbub Proma", "Kushal Gangaraju", "Nicolas Raul-Nita", "William Hager", "Francis Ferarro", "Daniel C. Molden", "James N. Druckman", "Ehsan Hoque"],
+                    "sub": "ARR Rolling Review (Submitted)",
+                    "across": "29 December 2026",
+                    "ref": "https://arxiv.org/abs/2612.45972"
+                }
+            ]
+        },
+        "projects" : {
+            "header" : "Selected Projects",
+            "items" : [
+                {
+                    "header" : "Motivated Reasoning Human Study Website",
+                    "sub" : "Full-stack online chat service for human data collection (IRB approved)",
+                    "across" : "August 2026 - December 2026",
+                    "skills" : ["React", "JavaScript", "MongoDB", "HCI"],
+                    "ref" : "https://github.com/willhager/motivation-human-study"
+                },
+                {
+                    "header" : "Motivated Reasoning Human Study Administration Page",
+                    "sub" : "Allows for monitoring of up to 10 live instances of the Motivated Reasoning Human Study Website",
+                    "across" : "November 2026 - December 2026",
+                    "skills" : ["React", "JavaScript", "MongoDB"],
+                    "ref" : "https://github.com/willhager/admin_motivation_human_study"
+                },
+                {
+                    "header" : "Inverse Turing Benchmark",
+                    "sub" : "Live benchmark for measuring machine-generated text detection of conversational dialogues.",
+                    "across" : "January 2026 - May 2026",
+                    "skills" : ["Gradio", "HuggingFace Spaces", "NLP"],
+                    "ref" : "https://huggingface.co/spaces/roc-hci/Inverse-Turing-Bench-Leaderboard"
+                }
+            ]
+        }
+    },
+    {
+        "path" : "/about",
+        "title" : "About",
+        "hero" : {
+            "above" : "About",
+            "main" : "Hi, I'm Will!",
+            "sub" : "I'm a third year computer science student at the University of Rochester. I'm interested in software engineering, web development, and HCI.",
+            "sub2" : "Outside of programming, I enjoy third-wave coffee and espresso, fencing, and baking!",
+            "buttonRow" : [
+                {
+                    "link": "https://github.com/willhager",
+                    "text" : "Github",
+                    "icon" : "github"
+                },
+                {
+                    "link" : "https://www.linkedin.com/in/w-hager",
+                    "text" : "LinkedIn",
+                    "icon" : "linkedin"
+                },
+                {
+                    "link" : "https://scholar.google.com/citations?user=nhrb15sAAAAJ&hl=en&oi=sra",
+                    "text" : "Google Scholar",
+                    "icon": "scholar"
+                },
+                {
+                    "link" : "mailto:whager1214@gmail.com",
+                    "text": "Email",
+                    "icon": "email"
+                }
+            ]
+        },
+        "skills" : {
+            "header" : "Skills",
+            "items" : [
+                {
+                    "header" : "Languages",
+                    "skills" : ["Java", "Python", "C", "Rust", "x86-64 Assembly", "JavaScript", "HTML/CSS", "GDScript"]
+                },
+                {
+                    "header": "Frameworks",
+                    "skills" : ["React.js", "Angular", "Gradio"]
+                },
+                {
+                    "header": "Tools and Software",
+                    "skills" : ["Git, Github, GitLab", "MongoDB", "ServiceNow", "Valgrind", "GDB"]
+                },
+                {
+                    "header": "Technical Skills",
+                    "skills" : ["LLM Alignment", "DistilBERT Training", "Object Oriented Programming", "Data Structures and Algorithmic Design"]
+                }
+            ]
+        }
+    }
+]

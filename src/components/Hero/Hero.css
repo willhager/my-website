@@ -1,0 +1,55 @@
+.hero {
+    display: flex;
+    flex-direction: column;
+    max-width: 50%;
+    margin: 1.5rem 0rem;
+}
+
+.hero-above {
+    color: var(--surface-alt-text);
+    margin-bottom: 0;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 90%;
+}
+
+.hero-main {
+    color: var(--surface-text);
+    font-family: "Crimson Pro", serif;
+    font-size: 2.5rem;
+}
+
+.hero-sub {
+    color: var(--surface-alt-text);
+    size: 120%;
+    margin-top: 0;
+}
+
+.hero-button {
+    background-color: var(--surface);
+    color: var(--surface-text);
+    width: fit-content;
+    padding: 8px 10px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-family: "Crimson Pro", serif;
+    transition: background-color 0.3s ease;
+    white-space: pre-wrap;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.hero-button:hover {
+    background-color: var(--surface-accent);
+}
+
+@media (max-width: 1590px) {
+    .hero {
+        max-width: 100%;
+    }
+
+    .hero-button-row {
+        display: flex;
+        flex-direction: row;
+        flex-wrap:wrap;
+    }
+}
