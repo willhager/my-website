@@ -1,7 +1,7 @@
 .hero {
     display: flex;
     flex-direction: column;
-    max-width: 50%;
+    max-width: 35%;
     margin: 1.5rem 0rem;
 }
 
