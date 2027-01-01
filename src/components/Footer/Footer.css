@@ -1,0 +1,17 @@
+.footer {
+  box-sizing: border-box;
+  margin: auto 5rem 0;
+  padding: 10px 0px;
+  font-family: "Crimson Pro", serif;
+  display: flex;
+  justify-content: flex-end;
+  color: var(--surface-alt-text);
+  font-size: 80%;
+}
+
+@media (max-width: 1200px) {
+  .footer {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+}
